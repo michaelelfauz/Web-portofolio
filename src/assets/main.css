@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-primary text-accent;
+}
+
+body {
+  background: radial-gradient(circle at 20% 20%, #0d1b2a, #000814 80%);
+  background-image: url('https://www.transparenttextures.com/patterns/stardust.png');
+  background-repeat: repeat;
+  color: #e2e8f0;
+  transition: background 0.8s ease, color 0.8s ease;
+}
